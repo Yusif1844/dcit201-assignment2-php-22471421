@@ -1,0 +1,105 @@
+===== QUESTION 1 =====
+===== STUDENT ACADEMIC RECORD =====
+Student ID: 22471421
+Student Name: Abdul Samed Yusif
+
+===== ADDING VALID SCORES =====
+bool(true)
+bool(true)
+bool(true)
+
+===== TESTING INVALID SCORE =====
+bool(false)
+
+===== TESTING DUPLICATE COURSE =====
+bool(false)
+
+===== TESTING BAD COURSE CODE =====
+bool(false)
+
+===== ACADEMIC SUMMARY =====
+Number of courses: 3
+Average score: 76
+
+===== COURSE GRADES =====
+DCIT 201 Score: 85
+DCIT 201 Grade: A
+MATH 121 Grade: B+
+STAT 111 Grade: C+
+Unknown Course Grade: N/A
+
+===== TESTING NAME VALIDATION =====
+Error: Name cannot be empty.
+
+===== TESTING PRIVATE PROPERTY =====
+Error: Cannot access private scores.
+
+===== TESTING READONLY PROPERTY =====
+Error: Cannot change readonly student ID.
+
+===== TESTING INVALID STUDENT ID =====
+Error: Student ID must be exactly 8 digits.
+
+===== END OF TESTING =====
+===== QUESTION 2 =====
+===== PRODUCT SUMMARIES =====
+Milk (FD001) - GHS 25.00 | Expiry Date: 2025-10-15
+Rice (FD002) - GHS 100.00 | Expiry Date: 2027-06-20
+Laptop (EL001) - GHS 5000.00 | Warranty: 24 months
+Samsung Galaxy (SP001) - GHS 3500.00 | Warranty: 12 months | Storage: 256 GB
+
+===== FOOD EXPIRY CHECK =====
+Milk expired: bool(true)
+Rice expired: bool(false)
+
+===== APPLYING DISCOUNT =====
+Original phone price: GHS 3500
+Phone price after 10% discount: GHS 3150
+
+===== INHERITANCE CHECK =====
+bool(true)
+SmartPhone parent class: ElectronicItem
+
+===== END OF TESTING =====
+===== QUESTION 3 =====
+===== CHECKOUT PAYMENTS =====
+Amount: GHS 200.00 | Method: MTN Mobile Money (0241234567) | Fee: GHS 2.00 | Total: GHS 202.00
+Amount: GHS 200.00 | Method: Card ending in 3456 | Fee: GHS 5.00 | Total: GHS 205.00
+Amount: GHS 200.00 | Method: Cash Payment | Fee: GHS 0.00 | Total: GHS 200.00
+Amount: GHS 200.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 203.50
+
+===== TOTAL FEES =====
+Total fees collected: GHS 10.50
+
+===== TESTING INVALID PHONE NUMBER =====
+Error: Phone number must be 10 digits starting with 0.
+
+===== END OF TESTING =====
+===== QUESTION 4 =====
+===== CSV REPORT =====
+Name,DCIT 201,MATH 121,STAT 111
+Abdul Samed Yusif,85,78,72
+Ahmed Ibrahim,90,82,88
+Mariam Ali,76,80,84
+Total records: 3
+Generated on 2026-12-29
+
+===== MARKDOWN REPORT =====
+# Student Academic Report
+
+| Name | DCIT 201 | MATH 121 | STAT 111 |
+| --- | --- | --- | --- |
+| Abdul Samed Yusif | 85 | 78 | 72 |
+| Ahmed Ibrahim | 90 | 82 | 88 |
+| Mariam Ali | 76 | 80 | 84 |
+Total records: 3
+Generated on 2026-12-29
+
+===== SAVING REPORTS =====
+CSV report saved to: output/student_scores.csv
+Markdown report saved to: output/student_scores.md
+
+===== TESTING ABSTRACT CLASS =====
+Error: Cannot create an object from an abstract class.
+
+===== END OF TESTING =====
